@@ -1,0 +1,218 @@
+.service-boxarea {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.service-singlebox {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 600px;
+    height: auto;
+    border-radius: 4px;
+    background-color: #fff;
+    text-align: center;
+    margin: 20px;
+    padding: 20px;
+}
+.service-imgarea {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 450px;
+    height: 350px;
+    margin-bottom: 10px;
+    padding: 20px;
+    -webkit-background-size: cover;
+    background-size: cover;
+    background-position: center center ;
+}
+.service-singlebox:nth-child(1) .service-imgarea {
+    background-image: url(../images/Personal.png);
+}
+.service-singlebox:nth-child(2) .service-imgarea {
+    background-image: url(../images/Business.png);
+}
+.service-singlebox:nth-child(3) .service-imgarea {
+    background-image: url(../images/Delivery.png);
+}
+.service-singlebox:nth-child(4) .service-imgarea {
+    background-image: url(../images/Custom.png);
+}
+.service-titletxt {
+    color: #3b271d;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 48px;
+}
+.service-txtarea {
+    padding-top: 20px;
+}
+.service-txtarea p{
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 30px;
+}
+.service-txtarea hr {
+    border: 2px solid #3b271d;
+    margin: auto;
+    width: 30%;
+}
+
+.textrates {
+
+}
+
+
+.textrates h1 {
+    margin: 20px 0px 0px 0px;
+    color: #3b271d;
+    text-align: center;
+    font-size: 32px;
+}
+.rates-flex{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.rates-flex h2 {
+    margin: 20px;
+    padding: 20px;
+    width: 400px;
+    text-align: center;
+    color: #3b271d;
+    border-top: 3px solid #3b271d;
+}
+.rates-flex span {
+    color: #f5c737;
+    text-shadow: 2px 2px 1px #3b261d;
+}
+.textrates p {
+    font-size: 16px;
+    color: #3b271d;
+    text-align: center;
+}
+.textrates a { 
+    text-decoration: none;
+    color: #f5c737;
+    transition: 0.5s;
+}
+.textrates a:hover {
+    text-decoration: underline;
+}
+
+
+@media screen and (max-width:768px){
+
+    .service-boxarea {
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
+    .service-singlebox {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 350px;
+        height: auto;
+        border-radius: 4px;
+        background-color: #fff;
+        text-align: center;
+        margin: 20px;
+        padding: 20px;
+    }
+    .service-imgarea {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 350px;
+        height: 200px;
+        margin-bottom: 10px;
+        padding: 20px;
+        -webkit-background-size: cover;
+        background-size: cover;
+        background-position: center center ;
+    }
+    .service-singlebox:nth-child(1) .service-imgarea {
+        background-image: url(../images/Personal.png);
+    }
+    .service-singlebox:nth-child(2) .service-imgarea {
+        background-image: url(../images/Business.png);
+    }
+    .service-singlebox:nth-child(3) .service-imgarea {
+        background-image: url(../images/Delivery.png);
+    }
+    .service-singlebox:nth-child(4) .service-imgarea {
+        background-image: url(../images/Custom.png);
+    }
+    .service-titletxt {
+        color: #3b271d;
+        font-size: 28px;
+        font-weight: 700;
+        line-height: 48px;
+    }
+    .service-txtarea {
+        padding-top: 20px;  
+    }
+    .service-txtarea p{
+        font-size: 15px;
+        font-weight: 400;
+        line-height: 30px;
+    }
+    .service-txtarea hr {
+        border: 2px solid #3b271d;
+        margin: auto;
+        width: 30%;
+    }
+    
+    .textrates {
+        
+    }
+
+    .textrates h1 {
+        margin: 20px 0px 0px 0px;
+        color: #3b271d;
+        text-align: center;
+        font-size: 32px;
+    }
+    .rates-flex{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .rates-flex h2 {
+        font-size: 16px;
+        font-weight: 600;
+        margin: 0px;
+        padding: 10px;
+        text-align: center;
+        color: #3b271d;
+        border-top: 0px solid transparent;
+    }
+    .rates-flex span {
+        color: #f5c737;
+        text-shadow: 2px 2px 1px #3b261d;
+    }
+    .textrates p {
+        font-size: 16px;
+        color: #3b271d;
+        text-align: center;
+    }
+    .textrates a { 
+        text-decoration: none;
+        color: #f5c737;
+        transition: 0.5s;
+    }
+    .textrates a:hover {
+        text-decoration: underline;
+    }
+}

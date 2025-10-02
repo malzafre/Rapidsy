@@ -1,0 +1,110 @@
+/*style for first form (address inputs)*/
+.first-form
+{
+    width: 800px;
+    position: absolute;
+    left: 20%;
+    transform: translate (-50%,-50%);
+}
+
+.first-form h1
+{
+    border-bottom: 6px solid burlywood;
+    width: 27%;
+    margin-bottom: 50px;
+}
+
+/*style for second form (style inputs)*/
+.second-form
+{
+    margin-top: 240px;
+    background:none;
+    width: 1150px;
+    position: absolute;
+    left: 12%;
+    transform: translate (-50%,-50%);
+}
+
+.second-form h3
+{
+    text-align: center;
+    margin-left: 38%;
+    border-bottom: 3px solid burlywood;
+    width: 15%;
+    margin-bottom: 50px;
+}
+
+/* Style for address fields*/
+.address-box
+{
+    display: inline-block;
+    width: 36%;
+    overflow: hidden;
+    font-size: 20px;
+    padding: 4px ;
+    border-bottom: 2px solid burlywood;
+}
+
+/* Style for address input fields*/
+.address-box input
+{
+    border: none;
+    outline: none;
+    background: none;
+    width: 65%;
+    float: left;
+    font-size: 18px;
+    padding-left: 10px;
+    margin-left: 12px;
+}
+
+/* Style for form fields*/
+.form-box
+{
+    margin-right: 80px;
+    display: inline-block;
+    width: 16%;
+    overflow: hidden;
+    font-size: 20px;
+    padding: 4px ;
+    background: none;
+    border-bottom: 1px solid burlywood;
+}
+
+/* Style for form input fields*/
+.form-box input
+{
+    border: none;
+    outline: none;
+    background-color: bisque;
+    width: 20%;
+    float: right;
+    font-size: 18px;
+    padding-left: 10px;
+    margin-left: 12px;
+}
+
+/* right space for from address*/
+#formOne
+{
+    margin-right: 200px;
+}
+
+/*class for labels*/
+.lb
+{
+
+    border-right: 2px solid black;
+    padding-right: 4%;
+    float: left;
+}
+
+.btn
+{
+    margin-top: 15%;
+    float: right;
+    border: none;
+    background-color: black;
+    color: chocolate;
+    padding: 9px 20px;
+}

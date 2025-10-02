@@ -1,0 +1,227 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: whitesmoke;
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.form-container {
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+/* PART 1 STYLING*/
+.part1-container {
+    width: 50%;
+    padding: 50px 35px;
+    margin: 175px auto;
+    text-align: center;
+    background: #d09b33;
+    border-radius: 5px;
+    box-shadow: 1px 4px 10px 1px #aaa;
+}
+.part1-container input[type=number] {
+    border-radius: 5px;
+    border: 1px solid #3b261d;
+    padding: 10px 15px;
+    background-color: whitesmoke;
+}
+.part1-container a {
+    font-size: 16px;
+    padding: 10px 5px;
+    font-weight: 550;
+    color: #3b261d;
+    cursor: pointer;
+    text-decoration: none;
+}
+.part1-container a:hover {
+    color: whitesmoke;
+    transition: 0.5s ease ;
+}
+#line-part1{
+    margin: 20px auto;
+    border: 2px solid whitesmoke;
+    width: 20%;
+}
+.part1-titletxt h1{
+    color: #3b261d;
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0px 60px;
+}
+/*PART 2 STYLING*/
+
+.part2-container {
+    width: 50%;
+    padding: 50px 35px;
+    margin: 175px auto;
+    text-align: center;
+    background: #d09b33;
+    border-radius: 5px;
+    box-shadow: 1px 4px 10px 1px #aaa;
+}
+.part2-container input[type=number] {
+    border-radius: 5px;
+    border: 1px solid #3b261d;
+    padding: 10px 15px;
+    background-color: whitesmoke;
+    margin: 5px 5px;
+}
+.part2-txtarea h1{
+    color: #3b261d;
+    font-size: 24px;
+    font-weight: 600;
+    margin: 15px 50 px;
+}
+.part2-txtarea p {
+    color: #3b261d;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 15px 60px;
+}
+.part2-container a {
+    font-size: 16px;
+    padding: 10px 5px;
+    font-weight: 550;
+    color: #3b261d;
+    cursor: pointer;
+    text-decoration: none;
+}
+.part2-container a:hover {
+    color: whitesmoke;
+    transition: 0.5s ease ;
+}
+#line-part1{
+    margin: 20px auto;
+    border: 2px solid whitesmoke;
+    width: 20%;
+}
+
+/* PART 3 STYLING */
+.service-boxarea {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.service-singlebox {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 500px;
+    height: auto;
+    border-radius: 4px;
+    background-color: whitesmoke;
+    text-align: center;
+    margin: 20px;
+    padding: 20px;
+}
+.service-imgarea {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 250px;
+    height: 150px;
+    margin-bottom: 10px;
+    padding: 20px;
+    -webkit-background-size: cover;
+    background-size: cover;
+    background-position: center center ;
+}
+.service-singlebox:nth-child(1) .service-imgarea {
+    background-image: url(../images/Personal.png);
+}
+.service-singlebox:nth-child(2) .service-imgarea {
+    background-image: url(../images/Business.png);
+}
+.service-singlebox:nth-child(3) .service-imgarea {
+    background-image: url(../images/Delivery.png);
+}
+.service-singlebox:nth-child(4) .service-imgarea {
+    background-image: url(../images/Custom.png);
+}
+.service-titletxt h1{
+    color: whitesmoke;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 48px;
+    padding: 5px 40px;
+    border-radius: 10px;
+    background-color: #3b261d;
+}
+.service-txtarea {
+    padding-top: 20px;
+}
+.service-txtarea p{
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 30px;
+}
+.service-txtarea hr {
+    margin: auto;
+    width: 30%;
+}
+.service-txtarea a {
+    text-decoration: none;
+}
+.service-txtarea a:hover {
+    color: #f5c737;
+}
+.choose-service {
+    text-align: center;
+    color: #3b261d;
+}
+
+
+
+
+
+
+
+
+
+
+
+/*LAST PART STYLING*/
+.done-container {
+    width: 50%;
+    padding: 50px 35px;
+    margin: 175px auto;
+    text-align: center;
+    background: #d09b33;
+    border-radius: 5px;
+    box-shadow: 1px 4px 10px 1px #aaa;
+}
+.done-txt {
+    color: #3b261d;
+}
+.done-txt h2 {
+    font-size: 24px;
+}
+.done-txt a {
+    padding: 10px 15px;
+    background-color: #3b261d;
+    color: whitesmoke;
+    text-decoration: none;
+}
+
+.custom-container {
+    width: 50%;
+    padding: 50px 35px;
+    margin: 175px auto;
+    text-align: center;
+    background: #d09b33;
+    border-radius: 5px;
+    box-shadow: 1px 4px 10px 1px #aaa;
+}
+.custom-txt input[type=text] {
+    padding: 50px 100px;
+}
+.custom-txt input[type=name] {
+    padding: 10px 15px;
+}

@@ -1,0 +1,89 @@
+<!-- Form for Laundry -->
+<!DOCTYPE html> 
+<html>
+<head>
+    <link rel="stylesheet" type="text/css" href="laundryLook.css">
+    <title>Laundry Form</title>
+</head>
+<body>
+    <form class="first-form" action="laundry.php" method="GET">
+        <h1> Laundry Form</h1>
+
+        <div id="formOne" class="address-box">
+
+            <!--LABEL for From address-->
+            <div class="lb">   
+                <label>From</label>
+            </div>
+
+             <!-- INPUT box for From address-->
+            <input  type="text" name="fromAdd" value=" ">
+        </div>
+        
+        <div class="address-box">
+            <!--LABEL for To address-->
+            <div class="lb">
+                <label>To</label>
+            </div>
+
+            <!-- INPUT box for To address-->
+           <input type="text" name="toAdd" value=" ">
+        </div>
+        
+    </form>
+
+    <form class="second-form">
+        <!-- LABEL for type and quantity-->
+        <div class="lb-type">
+            <h3> Types and Quantity</h3>
+        </div>
+
+
+        <div class="form-box">
+        <!-- LABEL for undergarment-->
+            <div class="lb">
+                <label>Undergarment</label>
+            </div>
+
+            <!-- INPUT box for undergarment-->
+                <input type="number" name="uw" value=" ">
+        </div>
+
+        <div class="form-box">
+            <!-- LABEL for topwear-->
+            <div class="lb">
+                <label>Top</label>
+            </div>
+            
+            <!-- INPUT box for topwear-->
+                <input type="number" name="tw" value=" ">
+        </div>
+
+        <div class="form-box">
+            <!-- LABEL for bottomwear-->
+            <div class="lb">
+                <label>Bottom</label>
+            </div>
+
+            <!-- INPUT box for bottomwear-->
+                <input type="number" name="bw" value=" ">
+        </div>
+
+        <div class="form-box">
+            <!-- LABEL for footwear-->
+            <div class="lb">
+                <label>Footwear</label>
+            </div>
+
+            <!-- INPUT box for footmwear-->
+                <input type="number" name="fw" value=" ">
+        </div>
+
+        <!-- BUTTON for showing sum-->
+
+        <a href="errandForm.html"><button class= "btn" type="submit" value= "Start" name="Strt">Start</button> </a>
+            
+    </form>
+    
+</body>
+</html>

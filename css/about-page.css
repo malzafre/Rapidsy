@@ -1,0 +1,85 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #3b261d;
+}
+.container {
+    position: relative;
+}
+.about-img {
+    background-color: #d09b33;
+    width: 100%;
+    height: 50vh;
+}
+.about-img h1 {
+    color: #3b261d;
+    padding-top: 20vh;
+    text-align: center;
+    font-size: 64px;
+    text-transform: uppercase;
+}
+.about-img p {
+    color: #3b261d;
+    text-align: center;
+    margin-top: 12px;
+    font-size: 24px;
+}
+.about-img hr {
+    width: 20%;
+    border: 2px solid #3b261d;
+    margin: auto;
+}
+.about-text{
+    font-size: 16px;
+    margin: 20px 100px;
+    text-align: justify;
+}
+.vision-text {
+    margin: 20px 100px;
+}
+.mission-text {
+    margin: 20px 100px;
+} 
+
+
+
+
+
+.faqs-img {
+    background-color: #d09b33;
+    width: 100%;
+    height: 50vh;
+}
+.faqs-img h1 {
+    color: #3b261d;
+    padding-top: 20vh;
+    text-align: center;
+    font-size: 64px;
+    text-transform: uppercase;
+}
+.faqs-img p {
+    color: #3b261d;
+    text-align: center;
+    margin-top: 12px;
+    font-size: 24px;
+}
+.faqs-img hr {
+    width: 20%;
+    border: 2px solid #3b261d;
+    margin: auto;
+}
+.faqs-text{
+    font-size: 16px;
+    margin: 20px 100px;
+    text-align: justify;
+}
+.faqs-text p {
+    margin: 10px 60px;
+}
+.faqs-text li {
+    margin: 10px 40px;
+}

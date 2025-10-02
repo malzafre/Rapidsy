@@ -1,0 +1,30 @@
+.footer-container {
+    position: relative;
+    background: linear-gradient(to bottom, rgba(239,178,56,1) 0%, rgba(208,155,51,1) 100%);
+    width: 100%;
+}
+.footertxt {
+    padding: 20px;
+    color: #3b271d;
+    text-align: center;
+}
+.footertxt ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+}
+.footertxt img {
+    margin: 10px;
+    width: 25px;
+    height: auto;
+}
+.footertxt h3 {
+    font-size: 16px;
+    text-transform: uppercase;
+}
+.footertxt h4 {
+    font-size: 14px;
+    color: whitesmoke;
+    font-weight: 400;
+}

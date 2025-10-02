@@ -1,0 +1,51 @@
+
+<!DOCTYPE html> 
+<html>
+<head>
+    <link rel="stylesheet" type="text/css" href="design.css">
+    <title>Send Errand Form</title>
+</head>
+<body>
+    <form class="whole-form"  method="POST">
+        <h1> Send Errand </h1>
+        <div id="formOne" class="form-box">
+    
+                <div class="lb">   
+                    <label>From</label>
+                </div>
+
+             <input  type="text" name="fromAdd" value=" ">
+        </div>
+        <div class="form-box">
+
+            <div class="lb">
+                <label>To</label>
+            </div>
+
+           <input type="text" name="toAdd" value=" ">
+        </div>    
+
+        <div class="item">
+            <div class="bag">
+                <label>Item</label>
+            </div>
+         <input type="text" name="item-name" placeholder="Describe your item" value=" ">
+        </div>
+
+        <div class="lb-note">
+            <label>Note</label>
+        </div>
+
+        <div class="note-box">
+        <textarea name="note"> </textarea> 
+        </div>
+
+        <div class="proceed">
+            <input class="procedd" type="button" value= "Done"name="testing" onclick="window.location.href='../form/donedelivery.html'">
+        </div>
+
+
+    </form>
+    
+</body>
+</html>

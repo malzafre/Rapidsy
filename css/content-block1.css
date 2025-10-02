@@ -1,0 +1,383 @@
+.container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: 100vh;
+}
+.container .slider {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 500%;
+    height: 100%;
+    animation: animate 17s linear infinite;
+}
+.container .slider .slide {
+    position: relative;
+    width: 20%;
+    height: 100%;
+    float: left;
+}
+.container .slider .slide .caption {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+.container .slider .slide .caption h1 {
+    color: #3b271d;
+    font-size: 48px;
+}
+.container .slider .slide .caption p {
+    color: whitesmoke;
+    font-size: 18px;
+}
+#txt1 h1 {
+    position: absolute;
+    top: 35%;
+    left: 0px;
+    right: 0px;
+    text-align: center;
+    font-size: 68px;
+}
+#txt1 p {
+    position: absolute;
+    top: 50%;
+    left: 0px;
+    right: 0px;
+    text-align: center;
+    font-size: 28px;
+    text-shadow: 1px 1px 5px #3b261d;
+}
+#txt1 button {
+    position: absolute;
+    text-transform: uppercase;
+    top: 60%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: inline-block;
+    font-size: 18px;
+    color: #3b261d;
+    font-weight: 600;
+    padding: 1.30vw 3vw;
+    background-color: #f5c737;
+    border-radius: 5px;
+    border: 2px solid rgba(0,0,0,0.5);
+    cursor: pointer;
+    transition: all 0.3s ease 0s;
+    max-width: 90%;
+    box-sizing: border-box;
+}
+#txt2 h1 {
+    position: absolute;
+    top: 35%;
+    left: 0px;
+    right: 0px;
+    text-align: center;
+    font-size: 68px;
+}
+#txt2 p {
+    position: absolute;
+    top: 50%;
+    left: 0px;
+    right: 0px;
+    text-align: center;
+    font-size: 28px;
+    text-shadow: 1px 1px 5px #3b261d;
+}
+#txt2 button {
+    position: absolute;
+    text-transform: uppercase;
+    top: 60%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: inline-block;
+    font-size: 18px;
+    color: #3b261d;
+    font-weight: 600;
+    padding: 1.30vw 3vw;
+    background-color: #f5c737;
+    border-radius: 5px;
+    border: 2px solid rgba(0,0,0,0.5);
+    cursor: pointer;
+    max-width: 90%;
+    box-sizing: border-box;
+}
+#txt3 h1 {
+    position: absolute;
+    top: 35%;
+    left: 0px;
+    right: 0px;
+    text-align: center;
+    font-size: 68px;
+}
+#txt3 p {
+    position: absolute;
+    top: 50%;
+    left: 0px;
+    right: 0px;
+    text-align: center;
+    font-size: 28px;
+    text-shadow: 1px 1px 5px #3b261d;
+}
+#txt3 button {
+    position: absolute;
+    text-transform: uppercase;
+    top: 60%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: inline-block;
+    font-size: 18px;
+    color: #3b261d;
+    font-weight: 600;
+    padding: 1.30vw 3vw;
+    background-color: #f5c737;
+    border-radius: 5px;
+    border: 2px solid rgba(0,0,0,0.5);
+    cursor: pointer;
+    max-width: 90%;
+    box-sizing: border-box;
+}
+#txt4 h1 {
+    position: absolute;
+    top: 35%;
+    left: 0px;
+    right: 0px;
+    text-align: center;
+    font-size: 68px;
+}
+#txt4 p {
+    position: absolute;
+    top: 50%;
+    left: 0px;
+    right: 0px;
+    text-align: center;
+    font-size: 28px;
+    text-shadow: 1px 1px 5px #3b261d;
+}
+#txt4 button {
+    position: absolute;
+    text-transform: uppercase;
+    top: 60%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: inline-block;
+    font-size: 18px;
+    color: #3b261d;
+    font-weight: 600;
+    padding: 1.30vw 3vw;
+    background-color: #f5c737;
+    border-radius: 5px;
+    border: 2px solid rgba(0,0,0,0.5);
+    cursor: pointer;
+    max-width: 90%;
+    box-sizing: border-box;
+}
+#txt1 button:hover, #txt2 button:hover, #txt3 button:hover, #txt4 button:hover {
+    box-shadow: 5px 5px 0px 0px rgba(0,0,0,0.4);  
+}
+.container .slider .slide.slide1 {
+    background: url(../images/SliderBG1.jpg);
+    background-size: cover;
+    background-position: center;
+    border-bottom: 1px solid #3b261d;
+}
+.container .slider .slide.slide2 {
+    background: url(../images/SliderBG2.jpg);
+    background-size: cover;
+    background-position: center;
+    border-bottom: 1px solid #3b261d;
+}
+.container .slider .slide.slide3 {
+    background: url(../images/SliderBG3.jpg);
+    background-size: cover;
+    background-position: center;
+    border-bottom: 1px solid #3b261d;
+}
+.container .slider .slide.slide4 {
+    background: url(../images/SliderBG4.jpg);
+    background-size: cover;
+    background-position: center;
+    border-bottom: 1px solid #3b261d;
+}
+@keyframes animate {
+    0% {
+        left: 0px;
+    }
+    20% {
+        left: 0px;
+    }
+    25% {
+        left: -100%;
+    }
+    45% {
+        left: -100%;
+    }
+    50% {
+        left: -200%;
+    }
+    70% {
+        left: -200%;
+    }
+    75% {
+        left: -300%;
+    }
+    95% {
+        left: -300%;
+    }
+    100% {
+        left: -400%;
+    }
+}
+@media screen and (max-width: 768px){
+    #txt1 h1 {
+        position: absolute;
+        top: 20%;
+        left: 0px;
+        right: 0px;
+        padding: 0px 10px;
+        text-align: center;
+        font-size: 48px;
+    }
+    
+    #txt1 p {
+        position: absolute;
+        left: 0px;
+        right: 0px;
+        text-align: center;
+        font-size: 16px;
+        padding: 0px 10px;
+        padding-top: 20px;
+        text-shadow: 1px 1px 5px #3b261d;
+    }
+    #txt1 button {
+        position: absolute;
+        text-transform: uppercase;
+        left: 50%;
+        transform: translateX(-50%);
+        display: inline-block;
+        font-size: 18px;
+        color: #3b261d;
+        font-weight: 600;
+        padding: 16px 30px;
+        background-color: #f5c737;
+        border-radius: 5px;
+        border: 2px solid rgba(0,0,0,0.5);
+        cursor: pointer;
+        transition: all 0.3s ease 0s;
+        max-width: 90%;
+        box-sizing: border-box;
+    }
+    #txt2 h1 {
+        position: absolute;
+        top: 20%;
+        left: 0px;
+        right: 0px;
+        padding: 0px 10px;
+        text-align: center;
+        font-size: 48px;
+    }
+    #txt2 p {
+        position: absolute;
+        left: 0px;
+        right: 0px;
+        text-align: center;
+        font-size: 16px;
+        padding: 0px 10px;
+        padding-top: 20px;
+        text-shadow: 1px 1px 5px #3b261d;
+    }
+    #txt2 button {
+        position: absolute;
+        text-transform: uppercase;
+        left: 50%;
+        transform: translateX(-50%);
+        display: inline-block;
+        font-size: 18px;
+        color: #3b261d;
+        font-weight: 600;
+        padding: 16px 30px;
+        background-color: #f5c737;
+        border-radius: 5px;
+        border: 2px solid rgba(0,0,0,0.5);
+        cursor: pointer;
+        transition: all 0.3s ease 0s;
+        max-width: 90%;
+        box-sizing: border-box;
+    }
+    #txt3 h1 {
+        position: absolute;
+        top: 27%;
+        left: 0px;
+        right: 0px;
+        text-align: center;
+        font-size: 48px;
+    }
+    #txt3 p {
+        position: absolute;
+        left: 0px;
+        right: 0px;
+        text-align: center;
+        font-size: 16px;
+        padding: 0px 10px;
+        text-shadow: 1px 1px 5px #3b261d;
+    }
+    #txt3 button {
+        position: absolute;
+        text-transform: uppercase;
+        left: 50%;
+        transform: translateX(-50%);
+        display: inline-block;
+        font-size: 18px;
+        color: #3b261d;
+        font-weight: 600;
+        padding: 16px 30px;
+        background-color: #f5c737;
+        border-radius: 5px;
+        border: 2px solid rgba(0,0,0,0.5);
+        cursor: pointer;
+        transition: all 0.3s ease 0s;
+        max-width: 90%;
+        box-sizing: border-box;
+    }
+    #txt4 h1 {
+        position: absolute;
+        top: 20%;
+        left: 0px;
+        right: 0px;
+        padding: 0px 10px;
+        text-align: center;
+        font-size: 48px;
+    }
+    #txt4 p {
+        position: absolute;
+        left: 0px;
+        right: 0px;
+        top: 63%;
+        text-align: center;
+        font-size: 16px;
+        padding: 0px 10px;
+        padding-top: 20px;
+        text-shadow: 1px 1px 5px #3b261d;
+    }
+    #txt4 button {
+        position: absolute;
+        top: 71%;
+        text-transform: uppercase;
+        left: 50%;
+        transform: translateX(-50%);
+        display: inline-block;
+        font-size: 18px;
+        color: #3b261d;
+        font-weight: 600;
+        padding: 16px 30px;
+        background-color: #f5c737;
+        border-radius: 5px;
+        border: 2px solid rgba(0,0,0,0.5);
+        cursor: pointer;
+        transition: all 0.3s ease 0s;
+        max-width: 90%;
+        box-sizing: border-box;
+    }
+    #txt1 button:hover, #txt2 button:hover, #txt3 button:hover, #txt4 button:hover {
+        box-shadow: 5px 5px 0px 0px rgba(0,0,0,0.4);  
+    }
+}

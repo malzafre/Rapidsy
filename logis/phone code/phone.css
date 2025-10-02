@@ -1,0 +1,67 @@
+.phone-box
+{
+    margin-top: 25%;
+    position: absolute;
+    left: 50%;
+    margin-right: -50%;
+    transform: translate(-50%, -50%);
+    width: 20%;
+    padding: 4px ;
+    border-bottom: 4px solid peru;
+}
+
+.phone-box input
+{
+    text-align: center;
+    border: none;
+    outline: none;
+    background:none;
+    width: 80%;
+    float: left;
+    font-size: 22px;
+    padding-left: 10px;
+    margin-left: 12px;
+}
+
+.Next
+{
+    margin-top: 32%;
+    position: absolute;
+    left: 50%;
+    margin-right: -50%;
+    transform: translate(-50%, -50%);
+}
+
+.send
+{
+    border: none;
+    color: black;
+    background-color: rgb(201, 158, 103);
+    font-size: 15px;
+    padding: 7px 13px;
+}
+
+h1
+{
+    color: rgb(87, 74, 62);
+    margin-top: 13%;
+    position: absolute;
+    left: 50%;
+    margin-right: -50%;
+    transform: translate(-50%, -50%);
+}
+
+input:focus::-webkit-input-placeholder
+{
+    opacity: 0;
+}
+
+input:focus::-moz-placeholder
+{
+    opacity: 0;
+}
+
+input:focus::-ms-placeholder
+{
+    opacity: 0;
+}
